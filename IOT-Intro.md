@@ -1,5 +1,8 @@
 ##0) Prologue
 
+In this project we control LEDs and display analog voltages using a web interface and an ESP8266.
+
+
 ###0.a) Install
 * If you don't have arduino
    * download it here: https://www.arduino.cc/en/main/software
