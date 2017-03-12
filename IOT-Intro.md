@@ -1,5 +1,3 @@
-# IOT Intro
-
 ##0) Prologue
 
 ###0.a) Install
