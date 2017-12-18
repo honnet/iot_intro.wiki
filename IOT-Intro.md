@@ -4,9 +4,8 @@ In this project we control LEDs and display analog voltages using a web interfac
 
 
 ## 0.a) Install
-* If you don't have arduino
-   * download it here: https://www.arduino.cc/en/main/software
-   * If you use windows/OSx you will probably need drivers: https://www.wemos.cc/downloads
+* If you don't have arduino, you can download it here: https://www.arduino.cc/en/main/software
+* If you use windows/OSx you will probably need drivers: https://wiki.wemos.cc/downloads
 * Start arduino and open the Preferences window
 * In the Additional Board Manager URLs field, enter: http://arduino.esp8266.com/versions/2.3.0/package_esp8266com_index.json
 * Open Tools -> Board -> Boards Manager
